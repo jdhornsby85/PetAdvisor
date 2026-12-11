@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: Pet Advisor
+## Notes: Hunter pets for WoW Forever: which pet suits leveling, dungeons, PvP or soloing, where to tame one near your level, and which abilities your pet can learn now or at what pet level. Type /pets to open.
+## Author: you
+## Version: 1.0.0
+## SavedVariables: PetAdvisorDB
+
+Data.lua
+PetAdvisor.lua
